@@ -2,5 +2,8 @@
   "redirects": [
     { "source": "/product/persil-machine-wash-3kg", "destination": "/product/persil-sachet-20g", "permanent": true }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    { "source": "/admin", "destination": "/admin/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
 }
